@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Perilla</title>
+    <link rel="stylesheet" href="/index-7d2d7dac825fade2.css" integrity="sha384-dPg/qMdBKia546tho+ORjT/jPMjP9Yc7ieH8TKqq+Q0ZaL4AiVKwW43KPVCgR+gZ"/>
+    <link rel="icon" href="/favicon-b157513949d8792b.ico" integrity="sha384-3jIayFZy7XM9jLsZ+w7rDEtENPYdG51TXBsabTdkcvXmYlI2q+V5ZRbOA8KzPQJF"/>
+  <link rel="modulepreload" href="/perillas-web-b421849c5e25157d.js" crossorigin="anonymous" integrity="sha384-Dx2bPVUidyaa002ohdwqJu0Ee0FNh5hPjVM36VKCzY0M3XGNMtJj+mXvRCyp12ys"><link rel="preload" href="/perillas-web-b421849c5e25157d_bg.wasm" crossorigin="anonymous" integrity="sha384-+VVl/RQ4zql+bfEOzy/zPtTg3UUorNB0oaPrtaQO9jEVpJVNzw6PdeYksx4v/116" as="fetch" type="application/wasm"></head>
+  <body>
+<script type="module">
+import init, * as bindings from '/perillas-web-b421849c5e25157d.js';
+const wasm = await init({ module_or_path: '/perillas-web-b421849c5e25157d_bg.wasm' });
+
+
+window.wasmBindings = bindings;
+
+
+dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
+
+</script></body>
+</html>
