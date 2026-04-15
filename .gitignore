@@ -1,0 +1,5 @@
+/dist/
+/target/
+/.claude
+/.vscode
+/PLAN.md
